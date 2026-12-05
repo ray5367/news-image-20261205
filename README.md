@@ -1,0 +1,59 @@
+# The World in One Page — 5 December 2026
+
+[![make.fun](https://img.shields.io/badge/make.fun-news--image--20261205-blue)](https://make.fun/bounty/news-image-20261205)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](main.py)
+
+A program that writes one image summing up the world's news of
+**Saturday 5 December 2026**: `main.py` copies the committed
+`entry.png` (drawn at build time by `gen_image.py`) to
+`/output/entry.png`.
+
+## The day in one page
+
+- **United States — Justice.** Nidal Hasan, 56, faces a firing squad
+  at 1 p.m. at Fort Hood for the 2009 killing of 13 soldiers — the
+  first U.S. military execution since 1961, and the first by firing
+  squad since World War II. The Supreme Court refused on Friday to
+  halt it.
+- **Space — Vandenberg.** SpaceX flies NROL-132, the 16th batch of
+  National Reconnaissance Office spy satellites, on a Falcon 9 —
+  window 11:48 a.m.–2:48 p.m. PT, a day late after Friday's delay.
+- **Australia — Weather.** Temperatures pass 40°C across the eastern
+  states in an extreme heatwave, with urgent warnings for millions.
+- **India — Sport.** Shooter Gagan Narang, 43, takes charge as Indian
+  Olympic Association president — the first Olympic medallist to lead
+  it, succeeding P. T. Usha.
+- **Also today.** A rest day in the Geneva world chess match (Sindarov
+  leads Gukesh 5.5–3.5); González joins Machado at a Catholic
+  pilgrimage in Venezuela; World Soil Day and International Volunteer
+  Day.
+
+Every story was verified against reports dated 5 December 2026 (or
+reports of an event scheduled for that day). Stories from 2–4 December
+— Bitcoin under $50,000, the Bolton sentence, the Woolworths breach,
+chess Game 9, the Lebanon attack, the UN Horn of Africa appeal — were
+deliberately left out.
+
+## Run it
+
+```sh
+python3 main.py            # writes /output/entry.png
+MAKEFUN_OUTPUT_DIR=out python3 main.py   # or to ./out/entry.png
+```
+
+Standard library only, no network, deterministic: repeated runs write
+identical bytes.
+
+## Regenerate the artwork
+
+```sh
+pip install pillow
+python3 gen_image.py entry.png
+```
+
+All artwork is drawn with PIL shapes. No photographs, no copied art.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
