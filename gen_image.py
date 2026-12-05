@@ -16,9 +16,10 @@ or against reports of an event scheduled for that day):
      Reconnaissance Office spy satellites, from Vandenberg
      11:48 a.m.-2:48 p.m. PT - a day late after Friday's delay
      (SpaceX / Launch Library, 5 Dec).
-  3. Eastern Australia swelters past 40C in an extreme heatwave
-     on Saturday, with urgent warnings for millions
-     (The West Australian, Saturday 5 Dec).
+  3. Australia's heatwave eases on the east coast on Saturday as a
+     cool change follows Friday's record 40C+ peak (Sydney cools
+     to 31C), while extreme-heat warnings stay in force inland
+     into next week (Reuters / weather reports, 4-5 Dec).
   4. Gagan Narang, 43, takes charge as Indian Olympic Association
      president today - the first Olympic medallist to lead it -
      succeeding P. T. Usha for a four-year term to 2030
@@ -217,7 +218,7 @@ def art_heat(draw, x, y, w, h):
         draw.line([(x0, y0), (x1, y1)], fill=ORANGE, width=5)
     draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GOLD,
                  outline=ORANGE, width=3)
-    lab = "40°C"
+    lab = "31°C"
     draw.text((cx - draw.textlength(lab, font=sans_b(24)) / 2, cy - 16), lab,
               font=sans_b(24), fill=DARKRED)
     tx = x + 116
@@ -225,12 +226,12 @@ def art_heat(draw, x, y, w, h):
                            outline=INK, width=3, fill=(252, 250, 244))
     draw.ellipse([tx - 10, y + 106, tx + 38, y + 136], fill=RED, outline=INK,
                  width=3)
-    draw.rectangle([tx + 8, y + 30, tx + 20, y + 124], fill=RED)
+    draw.rectangle([tx + 8, y + 98, tx + 20, y + 124], fill=RED)
     for i, t in enumerate(["45", "40", "35"]):
         ty = y + 30 + i * 30
         draw.line([(tx + 28, ty), (tx + 38, ty)], fill=INK, width=2)
         draw.text((tx + 40, ty - 8), t, font=sans(12), fill=GREY)
-    cap = "EAST COAST · EXTREME HEAT"
+    cap = "EAST COAST · COOL CHANGE"
     draw.text((x + (w - draw.textlength(cap, font=sans_b(13))) / 2, y + h - 22),
               cap, font=sans_b(13), fill=GREY)
 
@@ -299,12 +300,13 @@ def build():
     art_rocket(d, 320, 492, 164, 196)
     d.line([(512, 492), (512, 688)], fill=GREY, width=1)
     y3 = kicker(d, "AUSTRALIA — WEATHER", 528, y)
-    y3 = headline(d, "40°C AND RISING: EAST COAST SWELTERS", 528, y3, 280,
+    y3 = headline(d, "COOL CHANGE EASES EAST COAST HEAT", 528, y3, 280,
                   max_size=23)
     y3 += 4
-    para(d, "Temperatures pass 40°C across the eastern states as an "
-            "extreme heatwave grips the nation, with urgent warnings "
-            "for millions of people.", serif(16), 528, y3, 280, 21)
+    para(d, "Sydney cools to 31°C after Friday's record 40°C+ peak, "
+            "as a change sweeps the coast — but extreme-heat warnings "
+            "stay in force inland into next week.", serif(16), 528, y3,
+            280, 21)
     art_heat(d, 816, 492, 176, 196)
     rule(d, 32, 692, 992, width=2)
 
