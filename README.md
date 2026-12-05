@@ -20,7 +20,7 @@ A program that writes one image summing up the world's news of
   National Reconnaissance Office spy satellites, on a Falcon 9 —
   window 11:48 a.m.–2:48 p.m. PT, a day late after Friday's delay.
 - **Australia — Weather.** A cool change eases the east coast after
-  Friday's record 40°C+ peak (Sydney cools to 31°C), while
+  Friday's record 40°C+ peak (Sydney cools to 28°C), while
   extreme-heat warnings stay in force inland into next week.
 - **India — Sport.** Shooter Gagan Narang, 43, takes charge as Indian
   Olympic Association president — the first Olympic medallist to lead

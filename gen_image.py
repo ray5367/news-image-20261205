@@ -18,7 +18,7 @@ or against reports of an event scheduled for that day):
      (SpaceX / Launch Library, 5 Dec).
   3. Australia's heatwave eases on the east coast on Saturday as a
      cool change follows Friday's record 40C+ peak (Sydney cools
-     to 31C), while extreme-heat warnings stay in force inland
+     to 28C), while extreme-heat warnings stay in force inland
      into next week (Reuters / weather reports, 4-5 Dec).
   4. Gagan Narang, 43, takes charge as Indian Olympic Association
      president today - the first Olympic medallist to lead it -
@@ -218,7 +218,7 @@ def art_heat(draw, x, y, w, h):
         draw.line([(x0, y0), (x1, y1)], fill=ORANGE, width=5)
     draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=GOLD,
                  outline=ORANGE, width=3)
-    lab = "31°C"
+    lab = "28°C"
     draw.text((cx - draw.textlength(lab, font=sans_b(24)) / 2, cy - 16), lab,
               font=sans_b(24), fill=DARKRED)
     tx = x + 116
@@ -226,7 +226,7 @@ def art_heat(draw, x, y, w, h):
                            outline=INK, width=3, fill=(252, 250, 244))
     draw.ellipse([tx - 10, y + 106, tx + 38, y + 136], fill=RED, outline=INK,
                  width=3)
-    draw.rectangle([tx + 8, y + 98, tx + 20, y + 124], fill=RED)
+    draw.rectangle([tx + 8, y + 110, tx + 20, y + 124], fill=RED)
     for i, t in enumerate(["45", "40", "35"]):
         ty = y + 30 + i * 30
         draw.line([(tx + 28, ty), (tx + 38, ty)], fill=INK, width=2)
@@ -303,7 +303,7 @@ def build():
     y3 = headline(d, "COOL CHANGE EASES EAST COAST HEAT", 528, y3, 280,
                   max_size=23)
     y3 += 4
-    para(d, "Sydney cools to 31°C after Friday's record 40°C+ peak, "
+    para(d, "Sydney cools to 28°C after Friday's record 40°C+ peak, "
             "as a change sweeps the coast — but extreme-heat warnings "
             "stay in force inland into next week.", serif(16), 528, y3,
             280, 21)
